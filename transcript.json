@@ -1,0 +1,513 @@
+{
+ "language": "en",
+ "duration": 100.0,
+ "lines": [
+  {
+   "start": 4.53,
+   "end": 8.53,
+   "text": "My ass is making noises. I don't know what to do."
+  },
+  {
+   "start": 14.36,
+   "end": 19.06,
+   "text": "It's making quite a ruckus. It could happen to you."
+  },
+  {
+   "start": 24.0,
+   "end": 27.9,
+   "text": "I'm gonna find a corner and let it all come out."
+  },
+  {
+   "start": 33.53,
+   "end": 37.45,
+   "text": "My baby left me with her face looking kinda green."
+  },
+  {
+   "start": 43.12,
+   "end": 47.82,
+   "text": "I said to my baby, I hope my pants don't show a branching."
+  },
+  {
+   "start": 53.35,
+   "end": 57.43,
+   "text": "I'm gonna drop the trumpet and just let it all out."
+  },
+  {
+   "start": 57.43,
+   "end": 66.36,
+   "text": "If I don't know before what my ass was going to do,"
+  },
+  {
+   "start": 71.82,
+   "end": 78.34,
+   "text": "I would have planned much better and tried to find the location of the loop."
+  }
+ ],
+ "words": [
+  {
+   "start": 4.53,
+   "end": 4.95,
+   "word": "My"
+  },
+  {
+   "start": 4.95,
+   "end": 5.37,
+   "word": "ass"
+  },
+  {
+   "start": 5.37,
+   "end": 5.63,
+   "word": "is"
+  },
+  {
+   "start": 5.63,
+   "end": 6.05,
+   "word": "making"
+  },
+  {
+   "start": 6.05,
+   "end": 6.53,
+   "word": "noises."
+  },
+  {
+   "start": 7.19,
+   "end": 7.37,
+   "word": "I"
+  },
+  {
+   "start": 7.37,
+   "end": 7.61,
+   "word": "don't"
+  },
+  {
+   "start": 7.61,
+   "end": 7.81,
+   "word": "know"
+  },
+  {
+   "start": 7.81,
+   "end": 8.05,
+   "word": "what"
+  },
+  {
+   "start": 8.05,
+   "end": 8.23,
+   "word": "to"
+  },
+  {
+   "start": 8.23,
+   "end": 8.53,
+   "word": "do."
+  },
+  {
+   "start": 14.36,
+   "end": 14.62,
+   "word": "It's"
+  },
+  {
+   "start": 14.62,
+   "end": 15.1,
+   "word": "making"
+  },
+  {
+   "start": 15.1,
+   "end": 16.08,
+   "word": "quite"
+  },
+  {
+   "start": 16.08,
+   "end": 16.38,
+   "word": "a"
+  },
+  {
+   "start": 16.38,
+   "end": 17.14,
+   "word": "ruckus."
+  },
+  {
+   "start": 17.5,
+   "end": 17.62,
+   "word": "It"
+  },
+  {
+   "start": 17.62,
+   "end": 17.84,
+   "word": "could"
+  },
+  {
+   "start": 17.84,
+   "end": 18.28,
+   "word": "happen"
+  },
+  {
+   "start": 18.28,
+   "end": 18.7,
+   "word": "to"
+  },
+  {
+   "start": 18.7,
+   "end": 19.06,
+   "word": "you."
+  },
+  {
+   "start": 24.0,
+   "end": 24.22,
+   "word": "I'm"
+  },
+  {
+   "start": 24.22,
+   "end": 24.42,
+   "word": "gonna"
+  },
+  {
+   "start": 24.42,
+   "end": 24.92,
+   "word": "find"
+  },
+  {
+   "start": 24.92,
+   "end": 25.28,
+   "word": "a"
+  },
+  {
+   "start": 25.28,
+   "end": 25.64,
+   "word": "corner"
+  },
+  {
+   "start": 25.64,
+   "end": 26.24,
+   "word": "and"
+  },
+  {
+   "start": 26.24,
+   "end": 26.56,
+   "word": "let"
+  },
+  {
+   "start": 26.56,
+   "end": 26.8,
+   "word": "it"
+  },
+  {
+   "start": 26.8,
+   "end": 27.08,
+   "word": "all"
+  },
+  {
+   "start": 27.08,
+   "end": 27.36,
+   "word": "come"
+  },
+  {
+   "start": 27.36,
+   "end": 27.9,
+   "word": "out."
+  },
+  {
+   "start": 33.53,
+   "end": 33.77,
+   "word": "My"
+  },
+  {
+   "start": 33.77,
+   "end": 34.21,
+   "word": "baby"
+  },
+  {
+   "start": 34.21,
+   "end": 34.63,
+   "word": "left"
+  },
+  {
+   "start": 34.63,
+   "end": 34.93,
+   "word": "me"
+  },
+  {
+   "start": 34.93,
+   "end": 35.25,
+   "word": "with"
+  },
+  {
+   "start": 35.25,
+   "end": 35.47,
+   "word": "her"
+  },
+  {
+   "start": 35.47,
+   "end": 35.87,
+   "word": "face"
+  },
+  {
+   "start": 35.87,
+   "end": 36.55,
+   "word": "looking"
+  },
+  {
+   "start": 36.55,
+   "end": 37.13,
+   "word": "kinda"
+  },
+  {
+   "start": 37.13,
+   "end": 37.45,
+   "word": "green."
+  },
+  {
+   "start": 43.12,
+   "end": 43.3,
+   "word": "I"
+  },
+  {
+   "start": 43.3,
+   "end": 43.6,
+   "word": "said"
+  },
+  {
+   "start": 43.6,
+   "end": 43.86,
+   "word": "to"
+  },
+  {
+   "start": 43.86,
+   "end": 44.02,
+   "word": "my"
+  },
+  {
+   "start": 44.02,
+   "end": 44.48,
+   "word": "baby,"
+  },
+  {
+   "start": 44.96,
+   "end": 45.24,
+   "word": "I"
+  },
+  {
+   "start": 45.24,
+   "end": 45.52,
+   "word": "hope"
+  },
+  {
+   "start": 45.52,
+   "end": 45.78,
+   "word": "my"
+  },
+  {
+   "start": 45.78,
+   "end": 46.2,
+   "word": "pants"
+  },
+  {
+   "start": 46.2,
+   "end": 46.64,
+   "word": "don't"
+  },
+  {
+   "start": 46.64,
+   "end": 46.84,
+   "word": "show"
+  },
+  {
+   "start": 46.84,
+   "end": 47.04,
+   "word": "a"
+  },
+  {
+   "start": 47.04,
+   "end": 47.82,
+   "word": "branching."
+  },
+  {
+   "start": 53.35,
+   "end": 53.69,
+   "word": "I'm"
+  },
+  {
+   "start": 53.69,
+   "end": 53.93,
+   "word": "gonna"
+  },
+  {
+   "start": 53.93,
+   "end": 54.31,
+   "word": "drop"
+  },
+  {
+   "start": 54.31,
+   "end": 54.57,
+   "word": "the"
+  },
+  {
+   "start": 54.57,
+   "end": 55.07,
+   "word": "trumpet"
+  },
+  {
+   "start": 55.07,
+   "end": 55.65,
+   "word": "and"
+  },
+  {
+   "start": 55.65,
+   "end": 55.93,
+   "word": "just"
+  },
+  {
+   "start": 55.93,
+   "end": 56.37,
+   "word": "let"
+  },
+  {
+   "start": 56.37,
+   "end": 56.63,
+   "word": "it"
+  },
+  {
+   "start": 56.63,
+   "end": 56.85,
+   "word": "all"
+  },
+  {
+   "start": 56.85,
+   "end": 57.43,
+   "word": "out."
+  },
+  {
+   "start": 57.43,
+   "end": 58.03,
+   "word": "If"
+  },
+  {
+   "start": 62.58,
+   "end": 62.84,
+   "word": "I"
+  },
+  {
+   "start": 62.84,
+   "end": 63.02,
+   "word": "don't"
+  },
+  {
+   "start": 63.02,
+   "end": 63.34,
+   "word": "know"
+  },
+  {
+   "start": 63.34,
+   "end": 64.0,
+   "word": "before"
+  },
+  {
+   "start": 64.0,
+   "end": 64.44,
+   "word": "what"
+  },
+  {
+   "start": 64.44,
+   "end": 64.64,
+   "word": "my"
+  },
+  {
+   "start": 64.64,
+   "end": 64.94,
+   "word": "ass"
+  },
+  {
+   "start": 64.94,
+   "end": 65.36,
+   "word": "was"
+  },
+  {
+   "start": 65.36,
+   "end": 65.74,
+   "word": "going"
+  },
+  {
+   "start": 65.74,
+   "end": 66.0,
+   "word": "to"
+  },
+  {
+   "start": 66.0,
+   "end": 66.36,
+   "word": "do,"
+  },
+  {
+   "start": 71.82,
+   "end": 72.14,
+   "word": "I"
+  },
+  {
+   "start": 72.14,
+   "end": 72.38,
+   "word": "would"
+  },
+  {
+   "start": 72.38,
+   "end": 72.68,
+   "word": "have"
+  },
+  {
+   "start": 72.68,
+   "end": 73.16,
+   "word": "planned"
+  },
+  {
+   "start": 73.16,
+   "end": 73.84,
+   "word": "much"
+  },
+  {
+   "start": 73.84,
+   "end": 74.32,
+   "word": "better"
+  },
+  {
+   "start": 74.32,
+   "end": 74.92,
+   "word": "and"
+  },
+  {
+   "start": 74.92,
+   "end": 75.32,
+   "word": "tried"
+  },
+  {
+   "start": 75.32,
+   "end": 75.66,
+   "word": "to"
+  },
+  {
+   "start": 75.66,
+   "end": 76.06,
+   "word": "find"
+  },
+  {
+   "start": 76.06,
+   "end": 76.36,
+   "word": "the"
+  },
+  {
+   "start": 76.36,
+   "end": 77.2,
+   "word": "location"
+  },
+  {
+   "start": 77.2,
+   "end": 77.74,
+   "word": "of"
+  },
+  {
+   "start": 77.74,
+   "end": 77.98,
+   "word": "the"
+  },
+  {
+   "start": 77.98,
+   "end": 78.34,
+   "word": "loop."
+  }
+ ]
+}

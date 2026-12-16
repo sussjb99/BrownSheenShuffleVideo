@@ -1,0 +1,4 @@
+# Tested versions for this project
+numpy==2.5.5
+Pillow==10.2.0
+faster-whisper==1.2.1

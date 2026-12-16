@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Regenerated intermediate audio (see README step 1)
+audio16k.f32
+
+# Single-frame preview outputs from render.py
+preview_*.png
